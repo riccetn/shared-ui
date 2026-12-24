@@ -1,0 +1,21 @@
+@layer utilities {
+	[hidden] {
+		display: none !important;
+	}
+	@media (prefers-reduced-motion: reduce) {
+		*,
+		*::before,
+		*::after {
+			transition-duration: 0s !important;
+			animation-iteration-count: 1 !important;
+		}
+	}
+	@media (forced-colors: active) {
+		:focus-visible {
+			outline: 2px solid Highlight;
+		}
+		.seg [aria-pressed='true'] {
+			border: 1px solid Highlight;
+		}
+	}
+}

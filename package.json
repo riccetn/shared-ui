@@ -1,0 +1,23 @@
+{
+	"name": "@riccetn/shared-ui",
+	"version": "1.0.0",
+	"private": true,
+	"description": "Local fonts, styles and theme controls for static web apps",
+	"type": "module",
+	"exports": {
+		".": "./index.js",
+		"./theme": "./theme.js"
+	},
+	"files": [
+		"index.js",
+		"index.d.ts",
+		"theme.js",
+		"theme.d.ts",
+		"theme-switch.html",
+		"styles",
+		"fonts"
+	],
+	"scripts": {
+		"test": "node --test"
+	}
+}

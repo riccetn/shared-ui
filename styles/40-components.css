@@ -1,0 +1,91 @@
+@layer components {
+	/* the main action: ink, the page's ground for its text */
+	.btn.primary,
+	.addbtn,
+	button.save {
+		background: var(--ink);
+		border-color: var(--ink);
+		color: var(--bg);
+	}
+	.btn.primary:hover,
+	.addbtn:hover,
+	button.save:hover {
+		background: color-mix(in oklab, var(--ink) 84%, var(--bg));
+		border-color: color-mix(in oklab, var(--ink) 84%, var(--bg));
+	}
+	/* accent action */
+	.btn.accent {
+		background: var(--accent);
+		border-color: var(--accent);
+		color: var(--on-accent);
+	}
+	.btn.accent:hover {
+		background: color-mix(in oklab, var(--accent) 88%, var(--ink));
+		border-color: color-mix(in oklab, var(--accent) 88%, var(--ink));
+	}
+	.btn.ghost {
+		background: none;
+		border-color: transparent;
+		color: var(--ink-2);
+	}
+	.btn.ghost:hover {
+		background: var(--surface);
+		color: var(--ink);
+	}
+	.btn.small {
+		min-height: 28px;
+		padding: 3px 10px;
+		font-size: var(--text-meta);
+		border-radius: var(--radius-sm);
+	}
+	@media (pointer: coarse) {
+		.btn.small {
+			min-height: 44px;
+		}
+	}
+	/* a segmented control: one of a few, the picked one raised */
+	.seg {
+		display: inline-flex;
+		gap: 2px;
+		padding: 3px;
+		border-radius: 9px;
+		background: var(--surface-2);
+	}
+	.seg > * {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		gap: 6px;
+		min-height: var(--segment-height, 28px);
+		padding: 3px 14px;
+		border: 0;
+		border-radius: 7px;
+		background: none;
+		color: var(--ink-2);
+		font-size: var(--text-meta);
+		font-weight: 600;
+		text-decoration: none;
+	}
+	.seg > :hover {
+		background: color-mix(in oklab, var(--card) 50%, transparent);
+		color: var(--ink);
+	}
+	.seg > .on,
+	.seg > [aria-pressed='true'],
+	.seg > [aria-selected='true'],
+	.seg > [aria-current='true'] {
+		background: var(--card);
+		color: var(--ink);
+		box-shadow: 0 1px 2px rgb(0 0 0 / 0.12);
+	}
+	.themeSwitch button {
+		flex: 1;
+		min-width: 34px;
+		padding-inline: 8px;
+	}
+	@media (pointer: coarse) {
+		.seg > * {
+			min-height: 44px;
+		}
+	}
+}

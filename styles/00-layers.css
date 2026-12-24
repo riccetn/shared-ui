@@ -1,0 +1,2 @@
+/* Apps extend these layers with their layout, components and pages. */
+@layer tokens, base, layout, components, pages, utilities;

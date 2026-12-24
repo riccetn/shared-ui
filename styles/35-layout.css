@@ -1,0 +1,64 @@
+@layer layout {
+	.side {
+		display: flex;
+		flex-direction: column;
+		gap: 3px;
+		height: 100vh;
+		height: 100dvh;
+		overflow-y: auto;
+		overscroll-behavior: contain;
+		scrollbar-width: thin;
+		padding: calc(18px + env(safe-area-inset-top, 0px)) 12px calc(14px + env(safe-area-inset-bottom, 0px))
+			max(12px, env(safe-area-inset-left, 0px));
+		border-right: 1px solid var(--line);
+		background: var(--surface);
+	}
+	.brand {
+		display: flex;
+		align-items: center;
+		gap: 10px;
+		padding: 2px 8px 14px;
+		color: var(--ink);
+		font: 800 17px / 1.1 var(--font-display);
+		font-stretch: 92%;
+		letter-spacing: -0.01em;
+		text-decoration: none;
+	}
+	.pageTitle {
+		margin: 0 0 6px;
+		font-size: clamp(28px, 3.4vw, 32px);
+		font-weight: 800;
+		font-stretch: 86%;
+		letter-spacing: -0.02em;
+		line-height: 1.05;
+	}
+	.themeRow {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 8px;
+		padding-left: 10px;
+	}
+	.themeLabel {
+		color: var(--ink-2);
+		font-size: var(--text-small);
+	}
+	.themeSwitch svg {
+		flex: none;
+		width: 16px;
+		height: 16px;
+		fill: none;
+		stroke: currentColor;
+		stroke-width: 1.8;
+		stroke-linecap: round;
+		stroke-linejoin: round;
+	}
+	.themeName {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+		clip-path: inset(50%);
+		white-space: nowrap;
+	}
+}
